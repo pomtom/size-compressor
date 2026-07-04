@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Compression output (may contain user documents — never commit)
+compressed/
+
+# Python caches / build artifacts
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# Logs
+*.log
